@@ -1,0 +1,20 @@
+TY  - RPRT
+AU  - Kalogeropoulos, Stamatios
+TI  - When a tool flags errors, what do reviewers stop seeing?
+PY  - 2026
+DA  - 2026/12/27
+PB  - Social Growth
+M1  - SG-TR-2026-01
+M3  - Technical report
+LA  - en
+AB  - A reviewer can miss a wrong date on a draft sent back for correction or approve that same date for publication. Both decisions can earn the same review score. We examine this distinction in a proposed randomised study of error marks on AI-written drafts. Using 576 synthetic reviews, we hold all four planned outcomes and each reviewer’s return count fixed. The difference in approved errors between groups can range from 89 fewer to 13 more with marks. Preserving each draft’s return count as well rules out the reversal in this example. We propose reporting the review score, errors on approved drafts and the approval rate together. The calculation establishes a property of the score. It provides no evidence about human behaviour.
+KW  - human–AI interaction
+KW  - automation bias
+KW  - error detection
+KW  - editorial review
+KW  - approval decisions
+KW  - measurement validity
+N1  - Draft for comment. AI-assisted technical report based on 576 synthetic reviews. No human participant data or peer review.
+UR  - https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/
+L1  - https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/SG-TR-2026-01.pdf
+ER  -
