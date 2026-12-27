@@ -1,0 +1,211 @@
+{
+  "source": "https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/976143d68c1baa8d9edabb6afa7570019efc0840",
+  "unit": "one invented block of eight drafts, six approved, D2 always returned",
+  "original": [
+    {
+      "mask": 0,
+      "marks_D1_to_D8": [
+        1,
+        1,
+        0,
+        3,
+        2,
+        3,
+        3,
+        5
+      ],
+      "unhighlighted_seeds_D1_to_D8": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "approved_errors_D3_to_D7": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "unhighlighted_misses_approved_D3_to_D7": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "mask": 1,
+      "marks_D1_to_D8": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "unhighlighted_seeds_D1_to_D8": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "approved_errors_D3_to_D7": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "unhighlighted_misses_approved_D3_to_D7": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mask": 2,
+      "marks_D1_to_D8": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "unhighlighted_seeds_D1_to_D8": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "approved_errors_D3_to_D7": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "unhighlighted_misses_approved_D3_to_D7": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "original_means": {
+    "most_marks": {
+      "approved_errors": "26/9",
+      "unhighlighted_misses_approved": "2/3"
+    },
+    "uniform": {
+      "approved_errors": "13/5",
+      "unhighlighted_misses_approved": "8/15"
+    },
+    "hindsight": {
+      "approved_errors": "2",
+      "unhighlighted_misses_approved": "0"
+    }
+  },
+  "relocated_D3_E1_and_D7_E1_means": {
+    "most_marks": {
+      "approved_errors": "20/9",
+      "unhighlighted_misses_approved": "5/9"
+    },
+    "uniform": {
+      "approved_errors": "13/5",
+      "unhighlighted_misses_approved": "8/15"
+    },
+    "hindsight": {
+      "approved_errors": "2",
+      "unhighlighted_misses_approved": "1/3"
+    }
+  },
+  "original_means_freeze_D3_approved": {
+    "most_marks": {
+      "approved_errors": "26/9",
+      "unhighlighted_misses_approved": "2/3"
+    },
+    "uniform": {
+      "approved_errors": "11/4",
+      "unhighlighted_misses_approved": "7/12"
+    },
+    "hindsight": {
+      "approved_errors": "2",
+      "unhighlighted_misses_approved": "1/3"
+    }
+  },
+  "two_miss_sensitivity": {
+    "pairs": 153,
+    "most_marks_fewer_approved_errors": 62,
+    "most_marks_more_approved_errors": 81,
+    "ties": 10,
+    "equal_pair_means": {
+      "most_marks": {
+        "approved_errors": "70/27",
+        "unhighlighted_misses_approved": "5/9"
+      },
+      "uniform": {
+        "approved_errors": "122/45",
+        "unhighlighted_misses_approved": "77/135"
+      },
+      "hindsight": {
+        "approved_errors": "101/51",
+        "unhighlighted_misses_approved": "106/459"
+      }
+    },
+    "different_drafts_only": {
+      "seed_pairs": 130,
+      "draft_pairs": 15,
+      "equal_seed_pair_means": {
+        "most_marks": {
+          "approved_errors": "3041/1170",
+          "unhighlighted_misses_approved": "653/1170"
+        },
+        "uniform": {
+          "approved_errors": "27/10",
+          "unhighlighted_misses_approved": "17/30"
+        },
+        "hindsight": {
+          "approved_errors": "2",
+          "unhighlighted_misses_approved": "43/195"
+        }
+      },
+      "equal_draft_pair_means": {
+        "most_marks": {
+          "approved_errors": "8/3",
+          "unhighlighted_misses_approved": "47/81"
+        },
+        "uniform": {
+          "approved_errors": "8/3",
+          "unhighlighted_misses_approved": "5/9"
+        },
+        "hindsight": {
+          "approved_errors": "2",
+          "unhighlighted_misses_approved": "97/540"
+        }
+      }
+    }
+  }
+}
