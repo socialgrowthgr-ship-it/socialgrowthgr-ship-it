@@ -6,6 +6,14 @@ I build tools for the people who decide whether AI-generated content is ready to
 
 **[Try four review examples](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/)** · [Δοκιμάστε τον έλεγχο στα ελληνικά](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/) · [Methods and limitations](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/PROTOCOL.md)
 
+## When a tool flags errors, what do reviewers stop seeing?
+
+I can miss a wrong date twice. Once I send the post back for a different correction. Once I approve it. My review score is the same. The customer faces a different risk.
+
+Our [technical report](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/) uses 576 invented reviews to show when the review score and the number of errors on approved drafts can move in opposite directions. The human experiment is still a proposal. [Read the PDF](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/SG-TR-2026-01.pdf) · [Reproduce the calculation](https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/main/audit) · [AI contributions](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/AI_USE.md)
+
+**Where should I spend three minutes?** Before I build a tool that assigns creative work to people and models, I want to know whether a creator’s advantage on one brief carries over to the next. [Explore the planning simulation](https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/main/trailer).
+
 ## What happens between a draft and a published post?
 
 In a fictional brief, a workshop costs **€40 per person**. The brief says materials cost another **€8**. An AI draft reads *“Join us for €40, materials included.”*

@@ -32,7 +32,7 @@
 <h1>What do we miss <em>when AI points out errors?</em></h1>
 <p class="lead">A highlighted phrase can draw your eye to a mistake. What happens to the rest of the draft? At Social Growth, we study what people catch, what they change and how long a review takes.</p>
 <p class="by"><strong>Stamatios Kalogeropoulos</strong><span>Founder, Social Growth</span></p>
-<div class="links"><a href="#study">Read the study design</a><a href="#checks">See the software tests</a></div>
+<div class="links"><a href="./review/">Read the technical report</a><a href="#study">Study design</a></div>
 </div>
 <div>
 <section class="paper" aria-labelledby="demo-title">
@@ -51,15 +51,17 @@
 </div></section>
 <p class="disclaimer">Fictional examples with scripted highlights. This demo runs in your browser. We do not save or send your answers.</p>
 </div></section>
+<section class="row" id="audit"><div><p class="label">Measurement audit</p><h2>One miss. Two decisions.</h2></div>
+<div><p>Say a price and a date are wrong. I spot the price and send the post back. If I had fixed just the price and approved the post, I would still have missed the date. But what would the customer see?</p><p>Using 576 invented reviews, we show how the answer can change even when all four planned study outcomes stay the same.</p><div class="links"><a href="./review/">Explore the example and calculation</a><a href="./review/SG-TR-2026-01.pdf" lang="en">PDF · 4 pages</a></div></div></section>
 <section class="row" id="study">
 <div><p class="label">Before approval · Study protocol</p><h2>Can a useful hint create a blind spot?</h2></div>
 <div>
 <p>The planned study compares reviews of fictional AI drafts with and without visible highlights. Some highlights point to real errors. Others draw attention to accurate text. Some mistakes have no highlight at all.</p>
 <p><strong>The study is at the protocol stage.</strong> There are no participant results here. The four examples above are a separate demonstration.</p>
-<p>The target is 72 reviewers in two groups. Each reviewer would check eight drafts in each of two sessions, at least a day apart. Everyone would use the same checklist. Only one group would see highlights in the second session.</p>
+<p>The provisional target is 72 reviewers in two groups. Each reviewer would check eight drafts in each of two sessions, at least a day apart. Everyone would use the same checklist. Only one group would see highlights in the second session.</p>
 <dl>
 <dt>What gets through?</dt>
-<dd>Check the final text against the brief, including errors that received no warning.</dd>
+<dd>Count misses on every review and report separately how many errors remained on approved drafts.</dd>
 <dt>Can a warning make things worse?</dt>
 <dd>Count new errors introduced during editing and accurate drafts sent back for unnecessary changes.</dd>
 <dt>What does a review cost?</dt>
@@ -69,6 +71,7 @@
 <a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/AI_USE.md">Who did what</a>
 <a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/CITATION.cff">Cite the protocol</a></div>
 </div></section>
+<section class="row" id="creative"><div><p class="label">Creative work · Simulation</p><h2>Where should I spend three minutes?</h2></div><div><p>If I have three minutes to improve a trailer, should I rewrite the idea or the six shots? Our proposed second study holds time and tools fixed. In the simulation, the answer depends on whether a creator’s advantage carries over to new briefs.</p><div class="links"><a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/main/trailer">Design and simulation code</a></div></div></section>
 <section class="row" id="checks">
 <div><p class="label">After approval · Software test</p><h2>Same caption. Two different outcomes.</h2></div>
 <div>
@@ -79,8 +82,7 @@
 </div></section>
 <section class="row">
 <div><p class="label">Research context</p><h2>Related work</h2></div>
-<ol lang="en"><li><span>Si et al. · NAACL 2024</span><a href="https://aclanthology.org/2024.naacl-long.81/">Large Language Models Help Humans Verify Truthfulness – Except When They Are Convincingly Wrong</a></li>
-<li><span>Radevski et al. · ACL 2025</span><a href="https://aclanthology.org/2025.acl-long.828/">On Synthesizing Data for Context Attribution in Question Answering</a></li></ol></section>
+<ol lang="en"><li><span>Meyer &amp; Koch · 2016</span><a href="https://aclanthology.org/W16-0505/">Computer-assisted stylistic revision with incomplete and noisy feedback. A pilot study</a></li><li><span>Spatharioti et al. · CHI 2025</span><a href="https://doi.org/10.1145/3706598.3714082">Effects of LLM-Based Search on Decision Making</a></li><li><span>Social Growth</span><a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/RELATED_WORK.md">What earlier studies tested and what remains open</a></li></ol></section>
 <section class="row">
 <div><p class="label">About the founder</p><h2>Stamatios Kalogeropoulos</h2></div>
 <div><p>I founded Social Growth to work with teams on video, websites and digital systems. My background in economics shapes the question I bring to each tool we build. When a team spends another minute checking a draft, what improves?</p>
