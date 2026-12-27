@@ -4,9 +4,11 @@ Founder of [Social Growth](https://socialgrowth.gr) · Applied AI research and d
 
 I build tools for the people who decide whether AI-generated content is ready to publish. My background is in economics. At Social Growth, I study the trade-off between the time a review takes and the errors it catches.
 
+**[Try four review examples](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/)** · [Δοκιμάστε τον έλεγχο στα ελληνικά](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/) · [Methods and limitations](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/PROTOCOL.md)
+
 ## What happens between a draft and a published post?
 
-Imagine a workshop costs **€40 per person**. The brief says materials cost another **€8**. An AI draft reads *“Join us for €40, materials included.”*
+In a fictional brief, a workshop costs **€40 per person**. The brief says materials cost another **€8**. An AI draft reads *“Join us for €40, materials included.”*
 
 **Before approval** · Can a highlight help someone catch that error? What if it draws attention to another detail instead? Our [study protocol](https://github.com/socialgrowthgr-ship-it/ai-review-study) compares review with and without highlights. It includes a plan to measure missed errors, false alarms and review time. It contains synthetic examples and no participant findings.
 
