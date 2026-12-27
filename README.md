@@ -10,9 +10,15 @@ I build tools for the people who decide whether AI-generated content is ready to
 
 I can miss a wrong date twice. Once I send the post back for a different correction. Once I approve it. My review score is the same. The customer faces a different risk.
 
-Our [technical report](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/) uses 576 invented reviews to show when the review score and the number of errors on approved drafts can move in opposite directions. The human experiment is still a proposal. [Read the PDF](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/SG-TR-2026-01.pdf) · [Reproduce the calculation](https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/main/audit) · [Run four checks on eight drafts](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/DRY_RUN.md) · [AI contributions](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/AI_USE.md)
+Our [technical report](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/) uses 576 invented reviews to show when the review score and the number of errors on approved drafts can move in opposite directions. The human experiment is still a proposal. [DOI 10.5281/zenodo.25691583](https://doi.org/10.5281/zenodo.25691583) · [Read the PDF](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/review/SG-TR-2026-01.pdf) · [Reproduce the calculation](https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/main/audit) · [Run four checks on eight drafts](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/DRY_RUN.md) · [AI contributions](https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/main/AI_USE.md)
 
 **Where should I spend three minutes?** Before I build a tool that assigns creative work to people and models, I want to know whether a creator’s advantage on one brief carries over to the next. [Explore the planning simulation](https://github.com/socialgrowthgr-ship-it/ai-review-study/tree/main/trailer).
+
+## From the first idea to the final post
+
+1. [Three minutes to improve a trailer. Do I change the idea or the shots?](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/three-minutes/) · [Ελληνικά](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/three-minutes/)
+2. [I approved six posts. How many still had an error?](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/) · [Ελληνικά](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/six-approvals/)
+3. [The file passed. Would you still hold the post?](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/) · [Ελληνικά](https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/after-approval/)
 
 ## What happens between a draft and a published post?
 

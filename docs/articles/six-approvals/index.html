@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I approved six posts. How many still had an error? · Social Growth Research</title>
+<meta name="description" content="Swap two review decisions in eight fictional drafts. The same score can leave two or three approved posts in need of a correction.">
+<meta name="author" content="Stamatios Kalogeropoulos">
+<meta name="theme-color" content="#0d253c">
+<link rel="canonical" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/">
+<link rel="alternate" hreflang="en" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/">
+<link rel="alternate" hreflang="el" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/six-approvals/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I approved six posts. How many still had an error?">
+<meta property="og:description" content="Swap two review decisions in eight fictional drafts. The same score can leave two or three approved posts in need of a correction.">
+<meta property="og:url" content="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/">
+<link rel="icon" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/mark.png">
+<link rel="stylesheet" href="../article.css">
+<script defer src="../article.js"></script>
+<link rel="alternate" hreflang="x-default" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"I approved six posts. How many still had an error?","description":"Swap two review decisions in eight fictional drafts. The same score can leave two or three approved posts in need of a correction.","inLanguage":"en","datePublished":"2026-12-27","url":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/","mainEntityOfPage":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/six-approvals/","author":{"@type":"Person","name":"Stamatios Kalogeropoulos","url":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/"},"publisher":{"@type":"Organization","name":"Social Growth","url":"https://socialgrowth.gr"},"isPartOf":{"@type":"CreativeWorkSeries","name":"Social Growth Research","url":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/#articles"},"isAccessibleForFree":true,"citation":["https://doi.org/10.5281/zenodo.25691583","https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/DRY_RUN.md","https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/tests/test_delivery.py","https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/study/design.py"]}</script>
+</head>
+<body>
+<header class="mast">
+<a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/" class="brand"><img width="42" height="42" src="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/mark.png" alt="">Social Growth Research</a>
+<a class="lang" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/six-approvals/" hreflang="el" lang="el"><span class="english">English</span><span class="greek">Ελληνικά</span></a>
+</header>
+<main>
+<article>
+<div class="opening">
+<p class="eyebrow">02 / 03 · Editorial review · 27 Dec 2026</p>
+<h1>I approved six posts. How many still had an error?</h1>
+<p class="lead">I could tell you I caught 16 of the 18 mistakes in a batch of posts. If you were about to publish the six I approved, what would you ask me next?</p>
+<p class="byline"><a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/">Stamatios Kalogeropoulos</a> · Social Growth</p>
+</div>
+<div class="copy">
+<p>I’d ask which ones we need to open again.</p>
+<p>Imagine I’m checking a campaign. One post has the wrong price and the wrong date. I catch the price. If I send the post back, the date is still wrong, but the post is off the schedule. If I fix the price and approve it, the post is scheduled with the wrong date.</p>
+<p>We built a small test at Social Growth to work out how much we could learn from a review score alone. All eight posts and all the decisions in this exercise are invented.</p>
+<h2>Which draft would you send back?</h2>
+<p>It takes me 12 minutes and 4 seconds to review eight drafts. I miss one error in D3 and one in D4. On D8, I find all five original mistakes and introduce a new one while editing. That brings my count to <strong>three errors across eight reviews</strong>.</p>
+<p>I send D2 back even though it was correct. I have one more return. Try sending back D4, then D5. Watch which mistakes make it onto the schedule.</p>
+<figure class="lab">
+<figcaption>Eight invented drafts · 724 seconds</figcaption>
+<fieldset>
+<legend>D2 goes back. Which other draft do you return?</legend>
+<input type="radio" name="send-back" value="1" id="send-back-1" checked><label for="send-back-1">Return D4</label>
+<input type="radio" name="send-back" value="2" id="send-back-2"><label for="send-back-2">Return D5</label>
+<div class="view">
+<div class="drafts">
+<div class="draft"><b>D1</b><span>Approved</span><small>No errors</small></div>
+<div class="draft"><b>D2</b><span class="hold">Returned</span><small>No errors</small></div>
+<div class="draft"><b>D3</b><span>Approved</span><small class="err">1 missed</small></div>
+<div class="draft change"><b>D4</b><span data-state="1"><span class="hold">Returned</span></span><span data-state="2"><span>Approved</span></span><small class="err">1 missed</small></div>
+<div class="draft change"><b>D5</b><span data-state="1"><span>Approved</span></span><span data-state="2"><span class="hold">Returned</span></span><small>None missed</small></div>
+<div class="draft"><b>D6</b><span>Approved</span><small>None missed</small></div>
+<div class="draft"><b>D7</b><span>Approved</span><small>None missed</small></div>
+<div class="draft"><b>D8</b><span>Approved</span><small class="err">1 new error</small></div>
+</div>
+<div class="result" data-state="1" data-summary="2 errors pass. Six approvals. D3 and D8 contain one error each."><b>2 errors pass</b>Six approvals. D3 and D8 contain one error each.</div>
+<div class="result" data-state="2" data-summary="3 errors pass. Six approvals. D3, D4 and D8 contain one error each."><b>3 errors pass</b>Six approvals. D3, D4 and D8 contain one error each.</div>
+</div>
+<span class="announce" role="status" aria-atomic="true"></span>
+</fieldset>
+<p class="footnote">Both reviews count two missed errors and one new error. Only the decisions on D4 and D5 change.</p>
+</figure>
+
+<p>With D4 held back, two of the six approved posts need a correction. With D5 held back, three do. That’s a change from <strong>one in three to one in two</strong>. The same 16 original errors were caught. Review time, the number of approvals and the unnecessary return are identical.</p>
+<h2>How much work is left?</h2>
+<p>Three wrong details in one caption mean reopening one post. Three wrong details spread across three captions mean reopening three. A team looking at the total number of mistakes alone can’t tell which job is waiting for it.</p>
+<p>For the next batch, I’d put one line next to the approval button after a second person checks the approved copy against the brief.</p>
+<blockquote>8 assigned · 6 approved · 2 approvals needing correction · 2 errors in those approvals</blockquote>
+<p>If only some approvals were checked, I’d show how many. An unchecked post can’t count as a clean one. I’d also keep the returns visible. Sending every draft back would give us zero approved errors and nothing to publish.</p>
+</div>
+<section class="sources">
+<h2><span class="english">Sources and methods</span><span class="greek">Πηγές και μέθοδος</span></h2>
+<p>This worked example comes from a separate software test of 192 invented decisions. The <a href="https://doi.org/10.5281/zenodo.25691583">technical report</a> analyses 576 synthetic reviews. Neither tells us how people respond to highlights.</p><p><a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/DRY_RUN.md">Arithmetic</a> · <a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/tests/test_delivery.py">Four checks</a> · <a href="https://github.com/socialgrowthgr-ship-it/ai-review-study/blob/976143d68c1baa8d9edabb6afa7570019efc0840/study/design.py">Draft design</a></p><p>Social Growth builds review tools. AI assistants helped with the code and writing. This article has not been peer reviewed.</p>
+</section>
+</article>
+<aside>
+<p class="eyebrow"><span class="english">Read next</span><span class="greek">Διαβάστε επίσης</span></p>
+<a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/">The file passed. Would you still hold the post? <span aria-hidden="true">→</span></a>
+</aside>
+</main>
+<footer><a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/#articles">All three articles</a><a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/"><span class="english">All research</span><span class="greek">Όλη η έρευνα</span></a><a href="https://github.com/socialgrowthgr-ship-it/ai-review-study">GitHub</a><a href="https://socialgrowth.gr/en">socialgrowth.gr</a></footer>
+</body>
+</html>
