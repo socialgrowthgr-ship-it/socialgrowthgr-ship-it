@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The file passed. Would you still hold the post? · Social Growth Research</title>
+<meta name="description" content="Five local checks of SG Artifact Guard show how the same misleading caption can pass or fail depending on when the price changed.">
+<meta name="author" content="Stamatios Kalogeropoulos">
+<meta name="theme-color" content="#0d253c">
+<link rel="canonical" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/">
+<link rel="alternate" hreflang="en" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/">
+<link rel="alternate" hreflang="el" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/after-approval/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The file passed. Would you still hold the post?">
+<meta property="og:description" content="Five local checks of SG Artifact Guard show how the same misleading caption can pass or fail depending on when the price changed.">
+<meta property="og:url" content="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/">
+<link rel="icon" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/mark.png">
+<link rel="stylesheet" href="../article.css">
+<script defer src="../article.js"></script>
+<link rel="alternate" hreflang="x-default" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The file passed. Would you still hold the post?","description":"Five local checks of SG Artifact Guard show how the same misleading caption can pass or fail depending on when the price changed.","inLanguage":"en","datePublished":"2026-12-27","url":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/","mainEntityOfPage":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/after-approval/","author":{"@type":"Person","name":"Stamatios Kalogeropoulos","url":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/"},"publisher":{"@type":"Organization","name":"Social Growth","url":"https://socialgrowth.gr"},"isPartOf":{"@type":"CreativeWorkSeries","name":"Social Growth Research","url":"https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/#articles"},"isAccessibleForFree":true,"citation":["https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/9d4d96da64c86854a123fef9ff768668914813b4/checks/NOTE.md","https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/9d4d96da64c86854a123fef9ff768668914813b4/checks/results.txt","https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/9d4d96da64c86854a123fef9ff768668914813b4/checks/check_handoff.py","https://github.com/socialgrowthgr-ship-it/sg-artifact-guard/tree/6d067fde24d7f650c6150e13243437724b3397e5"]}</script>
+</head>
+<body>
+<header class="mast">
+<a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/" class="brand"><img width="42" height="42" src="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/mark.png" alt="">Social Growth Research</a>
+<a class="lang" href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/el/articles/after-approval/" hreflang="el" lang="el"><span class="english">English</span><span class="greek">Ελληνικά</span></a>
+</header>
+<main>
+<article>
+<div class="opening">
+<p class="eyebrow">03 / 03 · After approval · 27 Dec 2026</p>
+<h1>The file passed. Would you still hold the post?</h1>
+<p class="lead">The brief says €40 per person plus €8 for materials. The caption says “€40, materials included.” The file check comes back valid. Would you schedule it?</p>
+<p class="byline"><a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/">Stamatios Kalogeropoulos</a> · Social Growth</p>
+</div>
+<div class="copy">
+<p>I’d hold it. Then I’d ask to see the caption we approved.</p>
+<p>Someone reading the post would expect to pay €40. The workshop with materials costs €48. That €8 difference is easy to explain to the person checking the price. It’s invisible to a program comparing two identical copies of the wrong caption.</p>
+<h2>One caption, two histories</h2>
+<p>We ran the same misleading sentence through two fictional approvals at Social Growth. Both previews ended up with exactly the same wording. Before you open the two records below, try to predict when the file check would raise an alert.</p>
+<figure class="lab history">
+<figcaption>Final preview · Identical in both cases</figcaption>
+<p class="sample">“Workshop €40 per person, materials included.”</p>
+<details><summary>A · Reveal the approved caption</summary><p>“Workshop €40 per person, plus €8 for materials.”</p><p><b>Mismatch.</b> The caption changed after approval.</p></details>
+<details><summary>B · Reveal the approved caption</summary><p>“Workshop €40 per person, materials included.”</p><p><b>Valid.</b> The €8 was missing from the start.</p></details>
+<details><summary>See all five checks</summary><table><thead><tr><th scope="col">Case</th><th scope="col">Result or changed file</th></tr></thead><tbody><tr><td>Correct caption unchanged</td><td><code>valid</code></td></tr><tr><td>Caption edited</td><td><code>metadata.json</code></td></tr><tr><td>Destination changed</td><td><code>metadata.json</code></td></tr><tr><td>Poster day changed</td><td><code>poster.txt</code></td></tr><tr><td>Misleading caption unchanged</td><td><code>valid</code></td></tr></tbody></table></details>
+<p class="footnote">Select a row above to reveal the recorded outcome. These are stored examples.</p></figure>
+<p>In one case I’d look at the edit made after approval. In the other, I’d look at what the reviewer had in front of them when they said yes. Running the same check again would still tell us the files match.</p>
+<h2>Which detail changed?</h2>
+<p>We also left every word of the correct caption alone and changed the destination from account A to account B. We got the very same warning as when we changed the price. Both details sit in <code>metadata.json</code>. The warning tells me which file to open. I need to compare the values to find out what changed.</p>
+<h2>What I’d put beside the final preview</h2>
+<p>I’d show the source terms, the amount a customer would pay and the destination together. For this post, the line would read <strong>€40 + €8 materials = €48 per person · account A</strong>. After any edit I’d show the old and new values side by side and ask for a fresh decision before scheduling.</p>
+<p>That gives us a practical question for a future test. If we show the total at approval, do reviewers catch more pricing errors? And how often does the extra step hold up a post that was correct?</p>
+</div>
+<section class="sources">
+<h2><span class="english">Sources and methods</span><span class="greek">Πηγές και μέθοδος</span></h2>
+<p>We ran five local checks in preview mode with fictional materials using SG Artifact Guard v0.1.1. No test post went live. The unsigned receipt cannot identify the reviewer or authorise publication. We have yet to test the proposed screen with people.</p><p><a href="https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/9d4d96da64c86854a123fef9ff768668914813b4/checks/NOTE.md">Method</a> · <a href="https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/9d4d96da64c86854a123fef9ff768668914813b4/checks/results.txt">Recorded output</a> · <a href="https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/9d4d96da64c86854a123fef9ff768668914813b4/checks/check_handoff.py">Reproduce the checks</a> · <a href="https://github.com/socialgrowthgr-ship-it/sg-artifact-guard/tree/6d067fde24d7f650c6150e13243437724b3397e5">SG Artifact Guard v0.1.1</a></p><p>Social Growth builds review tools. AI assistants helped with the code and writing. This article has not been peer reviewed.</p>
+</section>
+</article>
+<aside>
+<p class="eyebrow"><span class="english">Read next</span><span class="greek">Διαβάστε επίσης</span></p>
+<a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/articles/three-minutes/">Three minutes to improve a trailer. Do I change the idea or the shots? <span aria-hidden="true">→</span></a>
+</aside>
+</main>
+<footer><a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/#articles">All three articles</a><a href="https://socialgrowthgr-ship-it.github.io/socialgrowthgr-ship-it/"><span class="english">All research</span><span class="greek">Όλη η έρευνα</span></a><a href="https://github.com/socialgrowthgr-ship-it/ai-review-study">GitHub</a><a href="https://socialgrowth.gr/en">socialgrowth.gr</a></footer>
+</body>
+</html>
