@@ -1,0 +1,34 @@
+.choose{padding-bottom:.1rem}
+.choose .choices{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.27rem,1.3vw,.65rem)}
+.choose .choices label{display:flex;flex-direction:column;padding:.68rem .1rem;gap:.45rem;min-height:6.25rem}
+.choose .choices label b{font:650 1.08rem/1.2 var(--mono)}
+.choose .choices label i{font-style:normal;font-size:1.35rem;line-height:1;font-weight:650}
+.choose .choices label .dots{display:flex;gap:3px;align-items:center;min-height:9px}
+.dots span{display:block;width:clamp(5px,1vw,8px);height:clamp(5px,1vw,8px);background:var(--teal);border-radius:50%}
+.choose .choices input:checked+label:before{display:none}
+.choices input:checked+label .dots span{background:var(--mint)}
+.choose .switch{margin-top:0;padding:0 0 1rem}
+.choose .switch legend{font-size:.98rem;font-weight:510;padding-bottom:.8rem;line-height:1.5}
+.choose .switch label{font-size:.94rem;padding:.65rem}
+.choose output{display:block;margin:1.15rem var(--gutter);padding:.9rem 1rem;border-left:3px solid var(--teal);background:#eff8fb;line-height:1.55}
+.choose output b{display:block;font-size:1.23rem;letter-spacing:-.02em;line-height:1.3;margin-bottom:.3rem}
+.choose .switch[hidden],.choose fieldset[hidden]{display:none}
+.choose .footnote{border-top:1px solid #d2e5ed;padding-block:1rem}
+.numbers caption{text-align:start;color:var(--pale);font-size:.92rem;padding:0 0 .45rem}
+.numbers td,.numbers th{width:33%;vertical-align:bottom;padding-block:.85rem}
+.numbers td{font:500 1.1rem/1.3 var(--mono)}
+.numbers th[scope=row]{font-weight:550;color:white}
+.numbers td.best{color:var(--mint);font-weight:750}
+.numbers tr>*:not(:first-child){text-align:end}
+.math{margin:1.35rem 0;border:1px solid var(--line);border-radius:.7rem;padding:.9rem 1.1rem;color:var(--pale)}
+.math summary{color:var(--mint);cursor:pointer;font-weight:600}
+.math p{margin:1rem 0 .2rem}
+.pass{border-top:1px solid var(--line);padding-top:1.4rem;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-top:1.8rem}
+.pass button{color:var(--ink);background:var(--mint);border:0;border-radius:2rem;padding:.75rem 1rem;cursor:pointer;font:600 .92rem/1.35 system-ui}
+.pass button:hover{background:white}
+.pass .actionAlt{color:white;background:transparent;border:1px solid var(--line)}
+.pass .actionAlt:hover{color:var(--ink)}
+.pass [role=status]{font-size:.93rem;color:var(--pale);overflow-wrap:anywhere}
+.pass[hidden]{display:none}
+@media(max-width:27rem){.choose .choices{grid-template-columns:repeat(5,minmax(0,1fr))}.lab.choose .switch{grid-template-columns:1fr}.numbers th{font-size:.82rem;hyphens:auto}.numbers td{font-size:1rem}.choose .switch label{font-size:.87rem}.choose .choices label{min-height:5.7rem}.pass{gap:.5rem}}
+@media print{.pass,.choose .switch,.choose .choices{display:none}.math p{display:block}.choose output{display:none}}
