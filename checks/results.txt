@@ -1,0 +1,5 @@
+Unchanged | valid
+Caption changed | artifact differs from manifest: metadata.json
+Destination changed | artifact differs from manifest: metadata.json
+Poster changed | artifact differs from manifest: poster.txt
+Misleading at approval, unchanged | valid

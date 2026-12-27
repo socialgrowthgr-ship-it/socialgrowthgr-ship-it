@@ -8,11 +8,11 @@ I build tools for the people who decide whether AI-generated content is ready to
 
 Imagine a workshop costs **€40 per person**. The brief says materials cost another **€8**. An AI draft reads *“Join us for €40, materials included.”*
 
-**Before approval** · Can a structured check against the brief help a reviewer spot the extra charge? I also want to know how often reviewers flag accurate drafts and how long each decision takes. This study is at the protocol stage. The workshop is a fictional example.
+**Before approval** · Can a highlight help someone catch that error? What if it draws attention to another detail instead? Our [study protocol](https://github.com/socialgrowthgr-ship-it/ai-review-study) compares review with and without highlights. It includes a plan to measure missed errors, false alarms and review time. It contains synthetic examples and no participant findings.
 
 **After approval** · If someone changes the corrected caption, how can the team tell? [SG Artifact Guard](https://github.com/socialgrowthgr-ship-it/sg-artifact-guard) is our open-source Python tool for checking files and delivery details against a recorded review decision. It can flag a changed caption. A person still has to check whether the price is right.
 
-[Run the demo](https://github.com/socialgrowthgr-ship-it/sg-artifact-guard#requirements-and-installation) · [Practical examples in Greek and English](https://github.com/socialgrowthgr-ship-it/sg-artifact-guard/blob/main/USE_CASES.md)
+[Reproduce our five software checks](https://github.com/socialgrowthgr-ship-it/socialgrowthgr-ship-it/blob/main/checks/NOTE.md) · [Run the tool](https://github.com/socialgrowthgr-ship-it/sg-artifact-guard#requirements-and-installation) · [Practical examples in Greek and English](https://github.com/socialgrowthgr-ship-it/sg-artifact-guard/blob/main/USE_CASES.md)
 
 ## Research collaboration
 
